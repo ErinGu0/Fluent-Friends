@@ -28,10 +28,9 @@ You can explore the app here:
 👉 [Open Fluent-Friends](https://x.thunkable.com/copy/ffa2215e70105ed08a01fc1c137b96ce)
 
 ## Tech Stack
-
-- Thunkable (no-code mobile app builder)
+- Frontend: Figma, Node.js
+- Backend: Firebase, PostgreSQL
 - GPT-based chatbot integration via API
-- Mobile-first design focused on students and newcomers
 
 ## About the Project
 
