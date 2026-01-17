@@ -25,7 +25,7 @@ The goal is to create a safe space to practice conversation, learn soft skills, 
 
 You can explore the app here:
 
-👉 [Open Fluent-Friends on Thunkable](https://x.thunkable.com/copy/ffa2215e70105ed08a01fc1c137b96ce)
+👉 [Open Fluent-Friends](https://x.thunkable.com/copy/ffa2215e70105ed08a01fc1c137b96ce)
 
 ## Tech Stack
 
